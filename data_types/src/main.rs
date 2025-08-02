@@ -69,4 +69,6 @@ fn main() {
     let empty_tuple: () = ();
 
     // arrays
+    let numbers: [u8; 3] = [1, 2, 3];
+    println!("arrays = {:?}", numbers);
 }
